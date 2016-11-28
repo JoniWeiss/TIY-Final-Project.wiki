@@ -1,4 +1,4 @@
 # Data Model for App
 (created in MindNode)
 
-![Image of Data Model](TIY-FInal-Project/README-files/data-model.png)
+![Image of Data Model](https://github.com/JoniWeiss-tiy/TIY-FInal-Project/blob/master/README-files/data-model.png)
