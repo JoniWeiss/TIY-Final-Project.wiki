@@ -1,4 +1,4 @@
 # Data Model for App
 (created in MindNode)
 
-![Image of Data Model](wiki-files/data-model.png)
+![Image of Data Model](README-files/data-model.png)
